@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitish B — Resume</title>
+  <meta name="description" content="Printable HTML and CSS resume for Nitish B, B.Tech Information Technology at Erode Sengunthar Engineering College (Expected 2029).">
+  <meta name="theme-color" content="#0c0d10">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,3 58,17.5 58,46.5 32,61 6,46.5 6,17.5' fill='%23111214' stroke='%23ffffff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='25' fill='%23ffffff'%3ENB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Switch between Black Smoked Glass and White Pearl Glass theme">
+
+  <div class="site-wrap">
+    <div class="bg-canvas" aria-hidden="true"></div>
+    <div class="bg-veil" aria-hidden="true"></div>
+
+    <div class="resume-shell">
+      <a href="#cv-main" class="skip-link">Skip to resume content</a>
+
+      <div class="resume-toolbar">
+        <a href="index.html" class="btn btn-outline">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5m6 6-6-6 6-6"/>
+          </svg>
+          <span>Back to Portfolio</span>
+        </a>
+
+        <div class="resume-toolbar-right">
+          <span class="resume-hint">Print-ready A4 &middot; Ctrl / Cmd + P</span>
+          <label for="theme-toggle" class="theme-btn" title="Switch Black/Grey or White/Black theme" aria-label="Switch monochrome theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </label>
+        </div>
+      </div>
+
+      <main id="cv-main">
+        <article class="resume-sheet liquid-card">
+          <header class="cv-header">
+            <h1 class="cv-name">Nitish <span>B</span></h1>
+            <p class="cv-tagline">Bachelor of Technology in Information Technology &middot; Tiruppur, Tamil Nadu</p>
+            <p class="cv-links">
+              <a href="https://www.linkedin.com/in/nitish-b-886852365" target="_blank" rel="noopener noreferrer">linkedin.com/in/nitish-b-886852365</a>
+              <span aria-hidden="true">&middot;</span>
+              <a href="https://github.com/BcNitish" target="_blank" rel="noopener noreferrer">github.com/BcNitish</a>
+            </p>
+          </header>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">Education</h2>
+            <div class="cv-row">
+              <p class="cv-entry-title">Erode Sengunthar Engineering College</p>
+              <span class="cv-entry-meta">Expected 2029</span>
+            </div>
+            <div class="cv-row">
+              <p class="cv-entry-sub">Bachelor of Technology in Information Technology (CGPA: 8.01)</p>
+              <span class="cv-entry-meta">Erode, Tamil Nadu</span>
+            </div>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">Technical Skills</h2>
+            <p class="cv-skills"><strong>Languages:</strong> HTML, CSS, Python, C, C++, SQL</p>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">Projects</h2>
+            <div class="cv-row">
+              <p class="cv-entry-title">ES Hospital &mdash; Patient Record System <span>| Node.js, Firebase, HTML/CSS/JS</span></p>
+              <a href="https://github.com/BcNitish/ES-Hospital" target="_blank" rel="noopener noreferrer" class="cv-entry-meta">github.com/BcNitish/ES-Hospital</a>
+            </div>
+            <ul class="cv-bullets">
+              <li>Built a role-based Patient Record System (Admin, Doctor, Receptionist, Lab Technician) and a read-only Patient Portal with Firebase Auth custom claims, server-enforced Firestore/Storage rules, and a hardened Node.js server (<code>helmet</code>, rate limits, timing-safe admin code checks).</li>
+              <li>Implemented <code>MRN-XXXXX</code> registration, appointment check-ins, clinical records, lab report uploads (<code>PDF/PNG/JPG</code> to Firebase Storage), live Chart.js KPIs, audit logging, and an Index Analyzer benchmarking full scans vs. filtered <code>limit(100)</code> Firestore queries.</li>
+              <li>Verified with Jest server tests, Firestore Rules emulator tests, ESLint, Prettier, and GitHub Actions CI.</li>
+            </ul>
+          </section>
+
+          <section class="cv-section">
+            <h2 class="cv-section-title">Certifications</h2>
+            <ul class="cv-bullets">
+              <li><strong>NPTEL:</strong> Cloud Computing.</li>
+              <li><strong>ForgeXAI 2026:</strong> Certificate of Participation, National Level 24 Hours Hackathon, Department of Artificial Intelligence and Data Science, Erode Sengunthar Engineering College (22 and 23 September 2026).</li>
+            </ul>
+          </section>
+        </article>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

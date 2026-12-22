@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitish B — Portfolio</title>
+  <meta name="description" content="Portfolio of Nitish B, B.Tech Information Technology student at Erode Sengunthar Engineering College (Expected 2029, CGPA: 8.01), based in Tiruppur, Tamil Nadu.">
+  <meta name="theme-color" content="#0c0d10">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpolygon points='32,3 58,17.5 58,46.5 32,61 6,46.5 6,17.5' fill='%23111214' stroke='%23ffffff' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='25' fill='%23ffffff'%3ENB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <!-- Pure-CSS state toggles (zero JavaScript) -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Switch between Black Smoked Glass and White Pearl Glass theme">
+  <input type="checkbox" id="nav-toggle" class="sr-only" aria-label="Toggle navigation menu">
+
+  <div class="site-wrap">
+    <!-- Fixed full-bleed misty monochrome mountain wallpaper -->
+    <div class="bg-canvas" aria-hidden="true"></div>
+    <div class="bg-veil" aria-hidden="true"></div>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Floating Liquid Glass Header Capsule -->
+    <div class="header-wrap">
+      <header class="header">
+        <nav class="nav" aria-label="Primary">
+          <a href="#home" class="nav-logo">Nitish <span>B</span></a>
+
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#services" class="nav-link">Focus</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#credentials" class="nav-link">Credentials</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="resume.html" class="nav-link nav-link--pill">Resume</a></li>
+          </ul>
+
+          <div class="nav-actions">
+            <label for="theme-toggle" class="theme-btn" title="Switch Black/Grey or White/Black theme" aria-label="Switch monochrome theme">
+              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+            </label>
+
+            <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+              <span></span>
+              <span></span>
+            </label>
+          </div>
+        </nav>
+        <div class="scroll-bar" aria-hidden="true"></div>
+      </header>
+    </div>
+
+    <!-- Pure-CSS Liquid Glass Mobile Drawer -->
+    <nav class="mobile-menu" aria-label="Mobile navigation">
+      <div class="mobile-menu-inner">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Focus</a>
+        <a href="#projects">Projects</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.html">Printable Resume &rarr;</a>
+      </div>
+    </nav>
+
+    <main id="main">
+      <!-- ==================== HOME ==================== -->
+      <section class="home section section--a" id="home">
+        <div class="container home-grid">
+          <div class="home-content">
+            <p class="home-subtitle">Hello, <span>I'm</span></p>
+            <h1 class="home-title">Nitish B</h1>
+            <h2 class="home-education">B.Tech Information Technology</h2>
+
+            <p class="home-desc">
+              Undergraduate at <strong>Erode Sengunthar Engineering College</strong> (Expected 2029, <strong>CGPA: 8.01</strong>), based in <strong>Tiruppur, Tamil Nadu</strong>. Focused on full-stack role-based web systems, Firestore &amp; SQL query performance benchmarking, and clean software engineering.
+            </p>
+
+            <div class="home-meta">
+              <span class="meta-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Tiruppur, Tamil Nadu
+              </span>
+              <span class="meta-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20V10M18 20V4M6 20v-4"/>
+                </svg>
+                8.01 / 10 CGPA
+              </span>
+              <span class="meta-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 10 12 5 2 10l10 5 10-5z"/>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                </svg>
+                Class of 2029
+              </span>
+            </div>
+
+            <div class="home-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>Explore ES Hospital</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"/>
+                </svg>
+              </a>
+              <a href="resume.html" class="btn btn-outline">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                </svg>
+                <span>Resume Sheet</span>
+              </a>
+            </div>
+
+            <div class="social-hex-row" aria-label="Social links">
+              <a href="https://github.com/BcNitish" target="_blank" rel="noopener noreferrer" class="hex-link" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+              <a href="https://www.linkedin.com/in/nitish-b-886852365" target="_blank" rel="noopener noreferrer" class="hex-link" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+              </a>
+              <a href="resume.html" class="hex-link" title="Printable Resume" aria-label="Open printable resume sheet">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <line x1="8" y1="13" x2="16" y2="13"/>
+                  <line x1="8" y1="17" x2="13" y2="17"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Brushed Silver / Liquid Glass Hexagon Portrait Frame -->
+          <div class="home-visual">
+            <div class="hero-hex-wrap">
+              <svg class="hero-hex-svg" viewBox="0 0 424 464" role="img" aria-label="Portrait of Nitish B inside a silver liquid glass hexagon frame">
+                <defs>
+                  <clipPath id="hero-hex-inner">
+                    <polygon points="212,20 395,126 395,338 212,444 29,338 29,126"/>
+                  </clipPath>
+                  <linearGradient id="hex-chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+                    <stop offset="32%" stop-color="#8c9099" stop-opacity="0.48"/>
+                    <stop offset="68%" stop-color="#2a2c32" stop-opacity="0.55"/>
+                    <stop offset="100%" stop-color="#f2f3f5" stop-opacity="0.82"/>
+                  </linearGradient>
+                  <linearGradient id="hex-glass-sheen" x1="0%" y1="0%" x2="80%" y2="90%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+                    <stop offset="38%" stop-color="#ffffff" stop-opacity="0.02"/>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <!-- Outer refractive silver bezel -->
+                <polygon points="212,4 410,118 410,346 212,460 14,346 14,118" fill="url(#hex-chrome)"/>
+                <!-- Crisp dark inner gasket -->
+                <polygon points="212,12 402,122 402,342 212,452 22,342 22,122" fill="#0d0e11"/>
+                <!-- Portrait -->
+                <image href="assets/nitish.jpg" x="29" y="20" width="366" height="424" preserveAspectRatio="xMidYMin slice" clip-path="url(#hero-hex-inner)"/>
+                <!-- Subtle optical glass glare over top-left facet -->
+                <polygon points="212,20 395,126 395,338 212,444 29,338 29,126" fill="url(#hex-glass-sheen)"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT ==================== -->
+      <section class="section section--b" id="about">
+        <div class="container about-grid">
+          <div class="about-hex-col">
+            <div class="about-hex" aria-label="Academic profile highlights">
+              <div class="about-hex-glass" aria-hidden="true"></div>
+              <svg class="about-hex-svg" viewBox="0 0 364 408" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="outline-chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity="0.82"/>
+                    <stop offset="50%" stop-color="#9ca0a8" stop-opacity="0.28"/>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0.65"/>
+                  </linearGradient>
+                </defs>
+                <polygon class="about-hex-stroke" points="182,8 354,107 354,301 182,400 10,301 10,107" stroke="url(#outline-chrome)" stroke-width="2.5"/>
+                <polygon class="about-hex-inner-stroke" points="182,22 340,113 340,295 182,386 24,295 24,113" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+              </svg>
+              <div class="about-hex-content">
+                <span class="hex-kicker">Academic Score</span>
+                <span class="hex-big">8.01<span>/10</span></span>
+                <span class="hex-label">B.Tech Information Technology</span>
+                <div class="hex-mini-grid">
+                  <div class="hex-mini">
+                    <strong>2029</strong>
+                    <span>Expected</span>
+                  </div>
+                  <div class="hex-mini">
+                    <strong>06</strong>
+                    <span>Languages</span>
+                  </div>
+                  <div class="hex-mini">
+                    <strong>24hr</strong>
+                    <span>ForgeXAI 2026</span>
+                  </div>
+                  <div class="hex-mini">
+                    <strong>NPTEL</strong>
+                    <span>Cloud Cert</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p class="section-sub">My <span>Intro</span></p>
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-text">
+              I'm <strong>Nitish B</strong>, a Bachelor of Technology student in <strong>Information Technology</strong> at Erode Sengunthar Engineering College (Expected 2029, CGPA: 8.01), based in <strong>Tiruppur, Tamil Nadu</strong>.
+            </p>
+            <p class="about-text">
+              My work focuses on <strong>full-stack role-based web systems</strong>, <strong>Cloud Firestore &amp; SQL query performance benchmarking</strong>, and structured clinical/operational record workflows—demonstrated in my flagship project, <strong>ES Hospital</strong>.
+            </p>
+
+            <div class="edu-box liquid-card">
+              <div class="edu-row">
+                <h3 class="edu-school">Erode Sengunthar Engineering College</h3>
+                <span class="edu-year">Expected 2029</span>
+              </div>
+              <p class="edu-sub">Bachelor of Technology in Information Technology &middot; Erode, Tamil Nadu</p>
+              <div class="cgpa-track" role="progressbar" aria-valuenow="8.01" aria-valuemin="0" aria-valuemax="10" aria-label="CGPA 8.01 out of 10">
+                <div class="cgpa-fill"></div>
+              </div>
+              <div class="cgpa-meta">
+                <span>Cumulative Grade Point Average</span>
+                <strong>8.01 / 10.0</strong>
+              </div>
+            </div>
+
+            <div class="home-actions">
+              <a href="resume.html" class="btn btn-primary">View Resume Sheet</a>
+              <a href="https://github.com/BcNitish/ES-Hospital" target="_blank" rel="noopener noreferrer" class="btn btn-outline">ES Hospital Repo &nearr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SKILLS ==================== -->
+      <section class="section section--a" id="skills">
+        <div class="container">
+          <div class="skills-grid">
+            <div class="skills-intro">
+              <p class="section-sub">Favorite <span>Skills</span></p>
+              <h2 class="section-title">Technical Skills</h2>
+              <p>
+                Core programming, web, and database languages listed on my resume—alongside the full-stack tools applied in ES Hospital—presented without arbitrary percentage bars.
+              </p>
+              <a href="#projects" class="btn btn-primary">See Projects</a>
+            </div>
+
+            <div class="skills-list-card liquid-card">
+              <ul class="skills-columns">
+                <li class="skill-item"><span>01.</span> HTML5</li>
+                <li class="skill-item"><span>04.</span> C</li>
+                <li class="skill-item"><span>02.</span> CSS3</li>
+                <li class="skill-item"><span>05.</span> C++</li>
+                <li class="skill-item"><span>03.</span> Python</li>
+                <li class="skill-item"><span>06.</span> SQL</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="stack-strip liquid-card">
+            <h3 class="stack-strip-title">ES Hospital Stack &amp; Applied Concepts</h3>
+            <ul class="chip-row">
+              <li class="chip chip--accent">Vanilla JavaScript</li>
+              <li class="chip chip--accent">Node.js</li>
+              <li class="chip chip--accent">Firebase Auth</li>
+              <li class="chip chip--accent">Cloud Firestore</li>
+              <li class="chip chip--accent">Firebase Storage</li>
+              <li class="chip chip--accent">Chart.js</li>
+              <li class="chip">Firebase Admin SDK</li>
+              <li class="chip">helmet</li>
+              <li class="chip">Jest</li>
+              <li class="chip">Firestore Rules Emulator</li>
+              <li class="chip">GitHub Actions CI</li>
+              <li class="chip">Role-Based Access Control (RBAC)</li>
+              <li class="chip">Query Performance Benchmarking</li>
+              <li class="chip">Audit Logging</li>
+              <li class="chip">Cloud Computing Fundamentals</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FOCUS AREAS ==================== -->
+      <section class="section section--b" id="services">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-sub">My <span>Focus Areas</span></p>
+            <h2 class="section-title">What I Do</h2>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card liquid-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                </svg>
+              </span>
+              <h3>Database &amp; Performance</h3>
+              <p>Benchmarking full scans vs. filtered Firestore queries, live aggregations, and SQL indexing fundamentals.</p>
+            </article>
+
+            <article class="service-card liquid-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </span>
+              <h3>Role-Based Security</h3>
+              <p>Building defense-in-depth RBAC with Node.js, Firebase Auth custom claims, and Firestore/Storage rules.</p>
+            </article>
+
+            <article class="service-card liquid-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </span>
+              <h3>Web Interfaces</h3>
+              <p>Building accessible, responsive multi-page UIs with Light/Dark theming and live Chart.js dashboards.</p>
+            </article>
+
+            <article class="service-card liquid-card">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </span>
+              <h3>Hackathon Builds</h3>
+              <p>Collaborating in 24-hour national-level hackathons such as ForgeXAI 2026 to solve practical problems.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FEATURED PROJECT ==================== -->
+      <section class="section section--a" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-sub">My <span>Featured Work</span></p>
+            <h2 class="section-title">Featured Project</h2>
+            <p class="section-desc">Hover any screenshot for frosted glass details, click to zoom full-size, and inspect the architecture modules below.</p>
+          </div>
+
+          <article class="project-feature">
+            <div class="project-top">
+              <div class="project-head-row">
+                <div>
+                  <div class="project-kicker">
+                    <span class="project-tag">Featured Project</span>
+                    <span class="project-badge">Node.js &middot; Firebase &middot; MedIndex</span>
+                  </div>
+                  <h3 class="project-name">ES Hospital &mdash; Patient Record System</h3>
+                </div>
+
+                <a href="https://github.com/BcNitish/ES-Hospital" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                  <span>View on GitHub &nearr;</span>
+                </a>
+              </div>
+
+              <p class="project-lead">
+                A role-based hospital <strong>Patient Record System</strong> built with <strong>HTML5, CSS3, Vanilla JavaScript, Node.js, Firebase Authentication, Cloud Firestore, Firebase Storage,</strong> and <strong>Chart.js</strong>—managing patient registration (<code>MRN-XXXXX</code>), appointments, clinical encounters, laboratory workflows, and a read-only Patient Portal while benchmarking indexed Firestore queries.
+              </p>
+
+              <ul class="project-bullets">
+                <li><strong>Defense-in-Depth RBAC:</strong> Dedicated views for <strong>Admin, Doctor, Receptionist,</strong> and <strong>Lab Technician</strong> plus a <code>portalUid</code>-isolated Patient Portal, enforced via Firebase Auth custom claims, <code>firestore.rules</code>, <code>storage.rules</code>, and token-verified <code>server.js</code> APIs (with <code>helmet</code>, rate limits, timing-safe admin codes, and 24-hour single-use invite links).</li>
+                <li><strong>Smart Search &amp; Query Benchmark Analyzer:</strong> Measures search latency in milliseconds across patient records and lab orders, and lets Admins compare <strong>full collection scans vs. filtered <code>limit(100)</code> Cloud Firestore queries</strong>.</li>
+                <li><strong>Clinical &amp; Lab Workflows:</strong> Appointment booking and check-in queues, longitudinal Medical History, ICD-10 Diagnoses, printable Prescriptions, lab result entry (<code>Normal</code>, <code>Abnormal</code>, <code>Critical</code>), and validated PDF/PNG/JPG uploads (up to <code>10 MB</code>) to <strong>Firebase Storage</strong>.</li>
+                <li><strong>Live Analytics, Audit Trails &amp; CI:</strong> Live <strong>Chart.js v4.4.1</strong> Firestore aggregations, keyword-based clinical reference lookup with SOAP summary export, <code>audit_logs</code> for mutations and <code>VIEW_*</code> reads, Jest + Firebase Emulator rule tests, ESLint, Prettier, and GitHub Actions CI.</li>
+              </ul>
+            </div>
+
+            <div class="project-gallery-wrap">
+              <div class="gallery-label-bar">
+                <span>Live Demo Screenshots</span>
+                <span>Click any screen to expand</span>
+              </div>
+
+              <div class="shot-grid">
+                <a href="#lb-dash" class="shot-card" aria-label="Expand Admin Dashboard screenshot">
+                  <img src="assets/es-hospital/03-admin-dashboard.png" alt="ES Hospital Admin Dashboard showing live KPIs and quick access modules">
+                  <div class="shot-overlay">
+                    <span class="shot-sub">Dashboard</span>
+                    <h4 class="shot-title">Admin Dashboard</h4>
+                    <span class="shot-cta">Expand view &nearr;</span>
+                  </div>
+                </a>
+
+                <a href="#lb-charts" class="shot-card" aria-label="Expand Analytics and Charts screenshot">
+                  <img src="assets/es-hospital/04-admin-charts.png" alt="ES Hospital System Activity Overview and Department Workload Chart.js graphs">
+                  <div class="shot-overlay">
+                    <span class="shot-sub">Analytics</span>
+                    <h4 class="shot-title">Activity &amp; Workload Charts</h4>
+                    <span class="shot-cta">Expand view &nearr;</span>
+                  </div>
+                </a>
+
+                <a href="#lb-login" class="shot-card" aria-label="Expand Staff Sign In screenshot">
+                  <img src="assets/es-hospital/01-login.png" alt="ES Hospital Staff Sign In screen with dark theme">
+                  <div class="shot-overlay">
+                    <span class="shot-sub">Authentication</span>
+                    <h4 class="shot-title">Staff Sign In</h4>
+                    <span class="shot-cta">Expand view &nearr;</span>
+                  </div>
+                </a>
+
+                <a href="#lb-signup" class="shot-card" aria-label="Expand Staff Registration screenshot">
+                  <img src="assets/es-hospital/02-staff-signup.png" alt="ES Hospital Staff Registration form with 5-rule password strength meter">
+                  <div class="shot-overlay">
+                    <span class="shot-sub">Onboarding</span>
+                    <h4 class="shot-title">Staff Registration</h4>
+                    <span class="shot-cta">Expand view &nearr;</span>
+                  </div>
+                </a>
+              </div>
+
+              <!-- Pure-CSS Architecture Module Tabs -->
+              <div class="module-tabs" role="region" aria-label="ES Hospital architecture highlights">
+                <input type="radio" name="mod-tab" id="mod-security" class="sr-only" checked>
+                <input type="radio" name="mod-tab" id="mod-query" class="sr-only">
+                <input type="radio" name="mod-tab" id="mod-lab" class="sr-only">
+                <input type="radio" name="mod-tab" id="mod-ci" class="sr-only">
+
+                <div class="module-tab-list" role="tablist">
+                  <label for="mod-security" class="module-tab-lbl" role="tab">Security</label>
+                  <label for="mod-query" class="module-tab-lbl" role="tab">Query Lab</label>
+                  <label for="mod-lab" class="module-tab-lbl" role="tab">Lab Flow</label>
+                  <label for="mod-ci" class="module-tab-lbl" role="tab">CI &amp; Tests</label>
+                </div>
+
+                <div class="module-panels">
+                  <div class="module-panel panel-security" role="tabpanel">
+                    <div class="module-panel-head">
+                      <span class="module-panel-title">Defense-in-Depth RBAC</span>
+                      <span class="module-panel-tag">Auth &amp; Rules</span>
+                    </div>
+                    <p>Client navigation guards improve UX while authoritative access is enforced by Firebase Auth custom claims, default-deny <code>firestore.rules</code> / <code>storage.rules</code>, and <code>server.js</code> bearer JWT APIs.</p>
+                    <div class="viz-row" aria-hidden="true">
+                      <span class="viz-node viz-node--accent">Auth Token</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Custom Claims</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Rules &amp; API</span>
+                    </div>
+                  </div>
+
+                  <div class="module-panel panel-query" role="tabpanel">
+                    <div class="module-panel-head">
+                      <span class="module-panel-title">Search &amp; Index Analyzer</span>
+                      <span class="module-panel-tag">Benchmarking</span>
+                    </div>
+                    <p>Measures search latency in milliseconds in <code>search.html</code> and lets Admins benchmark full collection scans vs. filtered <code>limit(100)</code> Cloud Firestore queries in <code>index-analyzer.html</code>.</p>
+                    <div class="viz-row" aria-hidden="true">
+                      <span class="viz-node viz-node--accent">Full Scan</span>
+                      <span class="viz-arrow">vs.</span>
+                      <span class="viz-node">Filtered limit(100)</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">ms Latency</span>
+                    </div>
+                  </div>
+
+                  <div class="module-panel panel-lab" role="tabpanel">
+                    <div class="module-panel-head">
+                      <span class="module-panel-title">End-to-End Lab Pipeline</span>
+                      <span class="module-panel-tag">Storage</span>
+                    </div>
+                    <p>Tracks orders from pending tests through sample management, result entry (<code>Normal</code>, <code>Abnormal</code>, <code>Critical</code>), and validated PDF/PNG/JPG uploads up to <code>10 MB</code> in Firebase Storage.</p>
+                    <div class="viz-row" aria-hidden="true">
+                      <span class="viz-node viz-node--accent">Pending</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Sample</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Results</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Storage PDF</span>
+                    </div>
+                  </div>
+
+                  <div class="module-panel panel-ci" role="tabpanel">
+                    <div class="module-panel-head">
+                      <span class="module-panel-title">Auditing &amp; Automated CI</span>
+                      <span class="module-panel-tag">Quality</span>
+                    </div>
+                    <p>Records creates, updates, deletes, and <code>VIEW_*</code> record reads in <code>audit_logs</code>. GitHub Actions runs syntax checks, ESLint, Prettier, Jest server tests, and Firestore Emulator security rule tests.</p>
+                    <div class="viz-row" aria-hidden="true">
+                      <span class="viz-node viz-node--accent">Lint &amp; Format</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Jest</span>
+                      <span class="viz-arrow">&rarr;</span>
+                      <span class="viz-node">Rules Emulator</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <details class="scope-details">
+                <summary>
+                  <span>Inspect Full Stack &amp; Scope</span>
+                  <span class="summary-plus" aria-hidden="true">+</span>
+                </summary>
+                <div class="scope-grid">
+                  <div class="scope-box">
+                    <h4>Roles &amp; Portal</h4>
+                    <p>Admin, Doctor, Receptionist, Lab Technician, plus a read-only Patient Portal isolated by <code>portalUid</code>.</p>
+                  </div>
+                  <div class="scope-box">
+                    <h4>Core Tech Stack</h4>
+                    <p>HTML5, CSS3, Vanilla JS, Node.js (<code>helmet</code>), Firebase Auth, Cloud Firestore, Firebase Storage, Admin SDK &amp; Chart.js v4.4.1.</p>
+                  </div>
+                  <div class="scope-box">
+                    <h4>Security Controls</h4>
+                    <p>Timing-safe <code>ADMIN_SIGNUP_CODE</code>, failure lockout, rate limits, 24-hr single-use invites, and schema-validated rules.</p>
+                  </div>
+                  <div class="scope-box">
+                    <h4>Testing &amp; License</h4>
+                    <p>Jest server &amp; Firestore Emulator rule suites, ESLint, Prettier, GitHub Actions CI &middot; MIT License.</p>
+                  </div>
+                </div>
+              </details>
+
+              <p class="demo-note">Demo Disclaimer: Built for academic DBMS study &amp; demonstration using sample data only&mdash;not intended for real patient PHI/PII without full HIPAA/DPDP compliance.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== CREDENTIALS ==================== -->
+      <section class="section section--b" id="credentials">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-sub">Verified <span>Credentials</span></p>
+            <h2 class="section-title">Certifications &amp; Recognition</h2>
+          </div>
+
+          <div class="creds-grid">
+            <article class="cred-card liquid-card">
+              <div>
+                <div class="cred-head">
+                  <span class="cred-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+                    </svg>
+                  </span>
+                  <span class="cred-type">Certification</span>
+                </div>
+                <p class="cred-issuer">NPTEL</p>
+                <h3 class="cred-title">Cloud Computing</h3>
+                <p class="cred-desc">Completed NPTEL certification in Cloud Computing, covering core concepts of cloud computing.</p>
+              </div>
+              <div class="cred-foot">
+                <span>NPTEL Online Course</span>
+                <span>Verified on Resume</span>
+              </div>
+            </article>
+
+            <article class="cred-card liquid-card">
+              <div>
+                <div class="cred-head">
+                  <span class="cred-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="8" r="6"/>
+                      <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/>
+                    </svg>
+                  </span>
+                  <span class="cred-type">Hackathon</span>
+                </div>
+                <p class="cred-issuer">ForgeXAI 2026</p>
+                <h3 class="cred-title">Certificate of Participation</h3>
+                <p class="cred-desc">National Level 24 Hours Hackathon, Department of Artificial Intelligence and Data Science, Erode Sengunthar Engineering College.</p>
+              </div>
+              <div class="cred-foot">
+                <span>22 and 23 September 2026</span>
+                <span>Erode, Tamil Nadu</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CONTACT ==================== -->
+      <section class="section section--a" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-sub">Get In <span>Touch</span></p>
+            <h2 class="section-title">Connect With Me</h2>
+          </div>
+
+          <div class="contact-grid">
+            <a href="https://github.com/BcNitish" target="_blank" rel="noopener noreferrer" class="contact-card liquid-card">
+              <span class="contact-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <strong>GitHub</strong>
+                  <span>github.com/BcNitish</span>
+                </span>
+              </span>
+              <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"/>
+              </svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/nitish-b-886852365" target="_blank" rel="noopener noreferrer" class="contact-card liquid-card">
+              <span class="contact-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <strong>LinkedIn</strong>
+                  <span>nitish-b-886852365</span>
+                </span>
+              </span>
+              <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10"/>
+              </svg>
+            </a>
+
+            <a href="resume.html" class="contact-card liquid-card">
+              <span class="contact-left">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <line x1="8" y1="13" x2="16" y2="13"/>
+                    <line x1="8" y1="17" x2="13" y2="17"/>
+                  </svg>
+                </span>
+                <span class="contact-meta">
+                  <strong>Resume Sheet</strong>
+                  <span>Print-Ready A4</span>
+                </span>
+              </span>
+              <svg class="contact-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+          </div>
+
+          <p class="contact-loc">Based in <strong>Tiruppur, Tamil Nadu</strong> &middot; Studying at Erode Sengunthar Engineering College</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Nitish <span>B</span></h3>
+          <p>B.Tech Information Technology &middot; Class of 2029</p>
+        </div>
+
+        <div class="social-hex-row" aria-label="Footer links">
+          <a href="https://github.com/BcNitish" target="_blank" rel="noopener noreferrer" class="hex-link" aria-label="GitHub profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/nitish-b-886852365" target="_blank" rel="noopener noreferrer" class="hex-link" aria-label="LinkedIn profile">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </a>
+          <a href="resume.html" class="hex-link" aria-label="Printable resume sheet">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+            </svg>
+          </a>
+        </div>
+
+        <p class="footer-copy">Pure HTML5 &amp; CSS3 &middot; Zero JavaScript</p>
+      </div>
+    </footer>
+
+    <!-- Liquid Glass Scroll-Up Pill -->
+    <a href="#top" class="scroll-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"/>
+      </svg>
+    </a>
+
+    <!-- Pure-CSS :target Lightboxes -->
+    <div id="lb-dash" class="lightbox" role="dialog" aria-label="Admin Dashboard full screenshot">
+      <div class="lightbox-inner">
+        <img src="assets/es-hospital/03-admin-dashboard.png" alt="ES Hospital Admin Dashboard showing live KPIs and quick access modules">
+        <div class="lightbox-bar">
+          <span>ES Hospital &mdash; Admin Dashboard (Live Firestore KPIs &amp; Quick Access)</span>
+          <a href="#projects" class="lightbox-close">Close &times;</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="lb-charts" class="lightbox" role="dialog" aria-label="Analytics and Charts full screenshot">
+      <div class="lightbox-inner">
+        <img src="assets/es-hospital/04-admin-charts.png" alt="ES Hospital System Activity Overview and Department Workload Chart.js graphs">
+        <div class="lightbox-bar">
+          <span>ES Hospital &mdash; System Activity Overview &amp; Department Workload Charts</span>
+          <a href="#projects" class="lightbox-close">Close &times;</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="lb-login" class="lightbox" role="dialog" aria-label="Staff Sign In full screenshot">
+      <div class="lightbox-inner">
+        <img src="assets/es-hospital/01-login.png" alt="ES Hospital Staff Sign In screen with dark theme">
+        <div class="lightbox-bar">
+          <span>ES Hospital &mdash; Staff Sign In &amp; Patient Portal Switcher</span>
+          <a href="#projects" class="lightbox-close">Close &times;</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="lb-signup" class="lightbox" role="dialog" aria-label="Staff Registration full screenshot">
+      <div class="lightbox-inner">
+        <img src="assets/es-hospital/02-staff-signup.png" alt="ES Hospital Staff Registration form with 5-rule password strength meter">
+        <div class="lightbox-bar">
+          <span>ES Hospital &mdash; Staff Registration &amp; 5-Rule Password Strength Meter</span>
+          <a href="#projects" class="lightbox-close">Close &times;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
